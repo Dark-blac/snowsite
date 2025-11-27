@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.github
+.bolt
+.gitignore
+README.md
+docker-compose.yml
+Dockerfile
